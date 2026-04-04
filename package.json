@@ -1,0 +1,27 @@
+{
+  "name": "flagforge-node",
+  "version": "0.1.0",
+  "description": "Node.js client for FlagForge feature flagging",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "packageManager": "yarn@4.13.0",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "typescript": "^5",
+    "vitest": "^1"
+  }
+}
