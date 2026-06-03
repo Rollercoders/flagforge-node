@@ -227,6 +227,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@rollercoders/flagforge-node@workspace:.":
+  version: 0.0.0-use.local
+  resolution: "@rollercoders/flagforge-node@workspace:."
+  dependencies:
+    typescript: "npm:^5"
+    vitest: "npm:^1"
+  languageName: unknown
+  linkType: soft
+
 "@rollup/rollup-android-arm-eabi@npm:4.60.1":
   version: 4.60.1
   resolution: "@rollup/rollup-android-arm-eabi@npm:4.60.1"
@@ -765,15 +774,6 @@ __metadata:
   checksum: 10c0/e345083c4306b3aed6cb8ec551e26c36bab5c511e99ea4576a16750ddc8d3240e63826cc624f5ae17ad4dc82e68a253213b60d556c11bfad064b7607847ed07f
   languageName: node
   linkType: hard
-
-"flagforge-node@workspace:.":
-  version: 0.0.0-use.local
-  resolution: "flagforge-node@workspace:."
-  dependencies:
-    typescript: "npm:^5"
-    vitest: "npm:^1"
-  languageName: unknown
-  linkType: soft
 
 "fs-minipass@npm:^3.0.0":
   version: 3.0.3

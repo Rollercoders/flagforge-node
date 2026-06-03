@@ -1,5 +1,5 @@
 {
-  "name": "flagforge-node",
+  "name": "@rollercoders/flagforge-node",
   "version": "0.1.0",
   "description": "Node.js client for FlagForge feature flagging",
   "type": "module",
@@ -11,13 +11,19 @@
       "types": "./dist/index.d.ts"
     }
   },
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "engines": {
     "node": ">=18"
   },
   "packageManager": "yarn@4.13.0",
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
     "build": "tsc",
+    "prepublishOnly": "yarn build",
     "test": "vitest run",
     "test:watch": "vitest"
   },
